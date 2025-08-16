@@ -2,6 +2,14 @@
 
 A modern, responsive portfolio website built with React, TypeScript, and Tailwind CSS.
 
+## 🌐 Live Demo
+
+**Visit my portfolio:** [https://tarunnandgouli.netlify.app/](https://tarunnandgouli.netlify.app/)
+
+## 📱 Repository
+
+**GitHub:** [https://github.com/Tarun-create8/My-Portfolio](https://github.com/Tarun-create8/My-Portfolio)
+
 ## 🚀 Features
 
 - Modern React with TypeScript
@@ -40,7 +48,13 @@ npm run dev
 
 4. Open [http://localhost:5173](http://localhost:5173) to view it in the browser.
 
+## 🚀 Deployment Status
+
+[![Netlify Status](https://api.netlify.com/api/v1/badges/your-site-id/deploy-status)](https://app.netlify.com/sites/tarunnandgouli/deploys)
+
 ## 🚀 Deployment on Netlify
+
+**✅ Successfully deployed to:** [https://tarunnandgouli.netlify.app/](https://tarunnandgouli.netlify.app/)
 
 ### Option 1: Deploy via Netlify UI (Recommended)
 
@@ -89,6 +103,15 @@ npm run build
 ```
 
 2. **Drag the `dist` folder** to [app.netlify.com/drop](https://app.netlify.com/drop)
+
+## ✅ Deployment Complete
+
+This portfolio has been successfully deployed to Netlify with the following features:
+- **Automatic builds** on every Git push
+- **Custom domain**: tarunnandgouli.netlify.app
+- **HTTPS enabled** for security
+- **Global CDN** for fast loading worldwide
+- **SPA routing** configured for smooth navigation
 
 ## 📁 Project Structure
 
